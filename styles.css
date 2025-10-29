@@ -1,0 +1,93 @@
+/* General Styling and Background */
+body {
+    background-color: brown; /* The large black area surrounding the grid */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* The Main Grid Container */
+.grid-container {
+    display: grid;
+    /* Creating a base grid of 6 columns and 12 rows for precise placement */
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    gap: 5px; /* The white spacing between blocks (Gutter) */
+    width: 900px; /* Adjust as needed */
+    height: 700px; /* Adjust as needed */
+    padding: 10px; /* Creates the outer white border effect */
+    background-color: white;
+}
+
+.grid-item {
+    background-color: #8BC34A; /* The specific light green color */
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    border: 1px solid white; 
+    box-sizing: border-box; 
+}
+
+/* --- Specific Item Placement using CSS Grid --- */
+
+/* Column 1 (Item 1) */
+.item-1 { 
+    grid-column: 1 / span 1; /* Starts at line 1, spans 1 column */
+    grid-row: 1 / span 12; /* Starts at line 1, spans all 12 rows */
+}
+
+/* Column 2 & 3 (Items 2-6) - Complex placement */
+.item-2 { 
+    grid-column: 2 / span 1; 
+    grid-row: 1 / span 5; /* Spans 5 rows */
+}
+.item-3 { 
+    grid-column: 3 / span 1; 
+    grid-row: 1 / span 4; /* Spans 4 rows */
+}
+.item-4 { 
+    grid-column: 2 / span 1; 
+    grid-row: 6 / span 7; /* Starts where item-2 ends, spans 7 rows */
+} 
+.item-5 { 
+    grid-column: 3 / span 1; 
+    grid-row: 5 / span 4; /* Starts where item-3 ends, spans 4 rows */
+}
+.item-6 { 
+    grid-column: 3 / span 1; 
+    grid-row: 9 / span 4; /* Starts where item-5 ends, spans 4 rows */
+}
+
+/* Column 4 (Items 7-10) - Uniform vertical blocks */
+.item-7 { grid-column: 4 / span 1; grid-row: 1 / span 3; }
+.item-8 { grid-column: 4 / span 1; grid-row: 4 / span 3; }
+.item-9 { grid-column: 4 / span 1; grid-row: 7 / span 3; }
+.item-10 { grid-column: 4 / span 1; grid-row: 10 / span 3; }
+
+/* Column 5 (Items 11-16) - Uniform vertical blocks */
+.item-11 { grid-column: 5 / span 1; grid-row: 1 / span 2; }
+.item-12 { grid-column: 5 / span 1; grid-row: 3 / span 2; }
+.item-13 { grid-column: 5 / span 1; grid-row: 5 / span 2; }
+.item-14 { grid-column: 5 / span 1; grid-row: 7 / span 2; }
+.item-15 { grid-column: 5 / span 1; grid-row: 9 / span 2; }
+.item-16 { grid-column: 5 / span 1; grid-row: 11 / span 2; }
+
+/* Column 6 (Items 17-28) - Single row blocks */
+.item-17 { grid-column: 6 / span 1; grid-row: 1 / span 1; }
+.item-18 { grid-column: 6 / span 1; grid-row: 2 / span 1; }
+.item-19 { grid-column: 6 / span 1; grid-row: 3 / span 1; }
+.item-20 { grid-column: 6 / span 1; grid-row: 4 / span 1; }
+.item-21 { grid-column: 6 / span 1; grid-row: 5 / span 1; }
+.item-22 { grid-column: 6 / span 1; grid-row: 6 / span 1; }
+.item-23 { grid-column: 6 / span 1; grid-row: 7 / span 1; }
+.item-24 { grid-column: 6 / span 1; grid-row: 8 / span 1; }
+.item-25 { grid-column: 6 / span 1; grid-row: 9 / span 1; }
+.item-26 { grid-column: 6 / span 1; grid-row: 10 / span 1; }
+.item-27 { grid-column: 6 / span 1; grid-row: 11 / span 1; }
+.item-28 { grid-column: 6 / span 1; grid-row: 12 / span 1; }
