@@ -1,6 +1,6 @@
 /* General Styling and Background */
 body {
-    background-color: brown; /* The large black area surrounding the grid */
+    background-color: red; /* The large black area surrounding the grid */
     margin: 0;
     padding: 0;
     display: flex;
